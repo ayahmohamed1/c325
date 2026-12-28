@@ -37,7 +37,7 @@ const content = {
     subtitle: 'choose one to open ↓',
     items: [
       { id: 'memories', icon: '📸', sticker: '/images/hello-kitty-camera.jpg', label: 'Captured\nMemories' },
-      { id: 'flowers', icon: '🌷', sticker: '/images/hello-kitty-flowers.jpg', label: 'lilie\n' },
+      { id: 'flowers', icon: '🌷', sticker: '/images/hello-kitty-flowers.jpg', label: 'tottie\n' },
       { id: 'song', icon: '🎵', sticker: '/images/hello-kitty-music.jpg', label: 'our\nsong' },
       { id: 'letter', icon: '💌', sticker: '/images/hello-kitty-cake.jpg', label: 'Love\nLetter' },
     ],
@@ -63,7 +63,7 @@ const content = {
   flowers: {
     title: 'for you',
     returnButton: 'RETURN',
-    flowerName: 'TULIP',
+    flowerName: 'lillie',
     flowerSubtitle: 'just like you — rare & beautiful',
     poems: [
       `"You are the light of my life, tottie. ❤️"`,
